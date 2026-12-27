@@ -2,7 +2,7 @@
 
 This program is a simple demo of MP3 player
 
-![A frame of mp3 player](screenshot.png)
+
 
 
 ## Files
