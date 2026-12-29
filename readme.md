@@ -14,8 +14,6 @@ This program is a simple demo of MP3 player
 | `style.css` | stylesheet |
 ![screenshot](image.png)
 
-## Paste it into Shadertoy
-
 
 ## Licence
 
